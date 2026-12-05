@@ -1,0 +1,139 @@
+/* ============================================================
+   navbar.css — Barra superior fija/sticky de Porteados
+   Incluye logo, menú, buscador, botón sesión y selector de tema.
+   Versión móvil: navegación compacta (off-canvas).
+   ============================================================ */
+
+.site-nav {
+  position: sticky; top: 0; z-index: 1000;
+  background: rgba(10, 20, 38, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border-soft);
+  transition: background .3s ease, border-color .3s ease;
+}
+html[data-theme="light"] .site-nav { background: rgba(238, 243, 251, 0.85); }
+
+.nav-inner {
+  height: var(--nav-h);
+  display: flex; align-items: center; gap: 1.2rem;
+}
+
+/* ---- Marca ---- */
+.nav-brand { display: flex; align-items: center; gap: .55rem; flex-shrink: 0; }
+.nav-brand [data-logo] { width: 36px; height: 36px; flex-shrink: 0; }
+.nav-brand .brand-name {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.15rem;
+  background: var(--gradient-brand); -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; letter-spacing: .5px;
+}
+
+/* ---- Menú principal ---- */
+.nav-menu { display: flex; align-items: center; gap: .25rem; margin-left: .5rem; }
+.nav-menu a {
+  position: relative;
+  padding: .5rem .85rem; border-radius: var(--r-sm);
+  color: var(--text-secondary); font-weight: 500; font-size: .92rem;
+  transition: color .2s, background .2s;
+}
+.nav-menu a:hover { color: var(--text-primary); background: rgba(8,123,255,.1); }
+.nav-menu a.active { color: var(--cyan); }
+.nav-menu a.active::after {
+  content: ''; position: absolute; left: .85rem; right: .85rem; bottom: .25rem;
+  height: 2px; border-radius: 2px; background: var(--gradient-brand);
+}
+
+/* ---- Buscador compacto ---- */
+.nav-search {
+  position: relative; flex: 1; max-width: 280px; margin-left: auto;
+}
+.nav-search .search-box {
+  display: flex; align-items: center; gap: .5rem;
+  padding: .5rem .8rem; border-radius: var(--r-md);
+  background: rgba(16,30,51,.6); border: 1px solid var(--border);
+  transition: border-color .2s, box-shadow .2s;
+}
+html[data-theme="light"] .nav-search .search-box { background: rgba(255,255,255,.7); }
+.nav-search .search-box:focus-within { border-color: var(--electric-blue); box-shadow: 0 0 0 3px rgba(8,123,255,.18); }
+.nav-search .search-box i { color: var(--text-secondary); font-size: .9rem; }
+.nav-search input { flex: 1; font-size: .9rem; color: var(--text-primary); }
+.nav-search input::placeholder { color: var(--text-secondary); }
+
+/* ---- Acciones ---- */
+.nav-actions { display: flex; align-items: center; gap: .5rem; flex-shrink: 0; }
+.nav-actions .btn { padding: .55rem 1rem; font-size: .88rem; }
+
+.theme-toggle {
+  width: 40px; height: 40px; border-radius: var(--r-md);
+  display: grid; place-items: center;
+  background: rgba(16,30,51,.6); border: 1px solid var(--border);
+  color: var(--text-secondary); transition: all .25s;
+}
+html[data-theme="light"] .theme-toggle { background: rgba(255,255,255,.7); }
+.theme-toggle:hover { color: var(--cyan); border-color: var(--electric-blue); transform: rotate(-12deg); }
+.theme-toggle .icon-sun { display: none; }
+html[data-theme="light"] .theme-toggle .icon-sun { display: block; }
+html[data-theme="light"] .theme-toggle .icon-moon { display: none; }
+
+/* ---- Botón de favoritos en navbar (con badge) ---- */
+.fav-nav-btn {
+  position: relative; width: 40px; height: 40px; border-radius: var(--r-md);
+  display: grid; place-items: center;
+  background: rgba(16,30,51,.6); border: 1px solid var(--border); color: var(--text-secondary);
+  transition: all .25s;
+}
+html[data-theme="light"] .fav-nav-btn { background: rgba(255,255,255,.7); }
+.fav-nav-btn:hover { color: var(--danger); border-color: var(--danger); transform: translateY(-2px); }
+.fav-nav-btn .fav-badge {
+  position: absolute; top: -6px; right: -6px; min-width: 18px; height: 18px; padding: 0 4px;
+  border-radius: 999px; background: var(--gradient-brand); color: #fff;
+  font-size: .68rem; font-weight: 700; display: grid; place-items: center;
+  border: 2px solid var(--bg-primary);
+}
+
+/* ---- Avatar de usuario pequeño (navbar) ---- */
+.user-avatar {
+  display: inline-grid; place-items: center;
+  width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+  font-family: var(--font-display); font-weight: 700; font-size: .72rem; color: #fff;
+  background: var(--gradient-brand);
+}
+.user-btn { display: inline-flex; align-items: center; gap: .5rem; }
+
+/* ---- Botón menú móvil ---- */
+.nav-burger {
+  display: none; width: 40px; height: 40px; border-radius: var(--r-md);
+  align-items: center; justify-content: center;
+  background: rgba(16,30,51,.6); border: 1px solid var(--border); color: var(--text-primary);
+}
+.nav-burger i { font-size: 1.1rem; }
+
+/* ---- Off-canvas móvil ---- */
+.mobile-overlay {
+  position: fixed; inset: 0; z-index: 1100;
+  background: rgba(5,11,22,.6); backdrop-filter: blur(4px);
+  opacity: 0; pointer-events: none; transition: opacity .3s;
+}
+.mobile-overlay.open { opacity: 1; pointer-events: auto; }
+
+.mobile-panel {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 1200;
+  width: min(320px, 84vw);
+  background: var(--bg-secondary); border-left: 1px solid var(--border);
+  transform: translateX(100%); transition: transform .3s cubic-bezier(.4,0,.2,1);
+  display: flex; flex-direction: column; padding: 1.2rem;
+}
+.mobile-panel.open { transform: translateX(0); }
+.mobile-panel-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+.mobile-panel .brand-row { display: flex; align-items: center; gap: .5rem; }
+.mobile-panel .brand-row [data-logo] { width: 32px; height: 32px; }
+.mobile-panel .brand-row .brand-name { font-family: var(--font-display); font-weight: 700; }
+.mobile-close { width: 36px; height: 36px; border-radius: var(--r-sm); display: grid; place-items: center; background: rgba(16,30,51,.6); border: 1px solid var(--border); color: var(--text-primary); }
+.mobile-menu { display: flex; flex-direction: column; gap: .25rem; }
+.mobile-menu a {
+  padding: .8rem 1rem; border-radius: var(--r-sm); color: var(--text-secondary);
+  font-weight: 500; display: flex; align-items: center; gap: .7rem; transition: all .2s;
+}
+.mobile-menu a:hover, .mobile-menu a.active { color: var(--cyan); background: rgba(8,123,255,.12); }
+.mobile-menu a i { width: 20px; text-align: center; color: var(--electric-blue); }
+.mobile-panel .btn { margin-top: auto; }

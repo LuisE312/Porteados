@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Logotipo Porteados">
+  <defs>
+    <linearGradient id="portaLogo" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00CFFF"/><stop offset="1" stop-color="#087BFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 16h28a10 10 0 0 1 10 10v12a8 8 0 0 1-13.2 6.05L40 42H24l-2.8 2.05A8 8 0 0 1 8 38V26a10 10 0 0 1 10-10Z"
+        stroke="url(#portaLogo)" stroke-width="3" fill="rgba(8,123,255,0.08)"/>
+  <circle cx="22" cy="30" r="3.2" fill="#00CFFF"/>
+  <circle cx="42" cy="30" r="3.2" fill="#087BFF"/>
+  <path d="M30 34h4M28 38h8" stroke="url(#portaLogo)" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

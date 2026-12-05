@@ -1,0 +1,126 @@
+/* ============================================================
+   cards.css — Tarjetas de contenido y ranking lateral
+   Usadas en home, páginas de categoría y resultados de búsqueda.
+   ============================================================ */
+
+/* ---------- Grid de tarjetas ---------- */
+.cards-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem;
+}
+.cards-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+
+/* ---------- Tarjeta de contenido ---------- */
+.content-card {
+  position: relative; display: flex; flex-direction: column;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r-lg); overflow: hidden;
+  transition: transform .2s ease, border-color .25s, box-shadow .25s;
+}
+.content-card:hover { transform: translateY(-4px); border-color: var(--electric-blue); box-shadow: var(--shadow-glow); }
+.content-card.hidden { display: none; }
+
+/* Portada */
+.cc-cover { position: relative; aspect-ratio: 16/10; overflow: hidden; }
+.cc-cover .placeholder { position: absolute; inset: 0; }
+.cc-cover .placeholder .ph-label { font-size: .7rem; }
+.cc-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.content-card:hover .cc-cover img { transform: scale(1.05); }
+.cc-cover .cc-cat {
+  position: absolute; top: .6rem; left: .6rem; z-index: 2;
+  background: rgba(5,11,22,.7); backdrop-filter: blur(6px);
+  border: 1px solid var(--border-soft); border-radius: 999px;
+  padding: .2rem .6rem; font-size: .7rem; font-weight: 600; color: var(--cyan);
+}
+.cc-cover .cc-fav {
+  position: absolute; top: .6rem; right: .6rem; z-index: 2;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(5,11,22,.6); backdrop-filter: blur(6px);
+  border: 1px solid var(--border-soft); color: var(--text-secondary);
+  display: grid; place-items: center; transition: all .2s;
+}
+.cc-cover .cc-fav:hover { color: var(--danger); border-color: var(--danger); }
+.cc-cover .cc-fav.active { color: var(--danger); border-color: var(--danger); }
+
+/* Cuerpo */
+.cc-body { padding: .9rem 1rem 1rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
+.cc-body h3 {
+  font-size: 1rem; line-height: 1.3; display: -webkit-box;
+  -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+}
+.cc-body .cc-dev { font-size: .78rem; color: var(--text-secondary); }
+.cc-body .cc-meta {
+  display: flex; flex-wrap: wrap; gap: .4rem .8rem;
+  font-size: .76rem; color: var(--text-secondary);
+}
+.cc-body .cc-meta span { display: inline-flex; align-items: center; gap: .3rem; }
+.cc-body .cc-meta i { color: var(--electric-blue); font-size: .8rem; }
+.cc-body .cc-foot {
+  margin-top: auto; padding-top: .6rem; border-top: 1px solid var(--border-soft);
+  display: flex; align-items: center; justify-content: space-between; gap: .5rem;
+}
+.cc-body .cc-foot .btn { padding: .45rem .8rem; font-size: .8rem; flex: 1; }
+.cc-body .cc-foot .rating { font-size: .8rem; }
+
+/* ---------- Ranking lateral (más descargados) ---------- */
+.ranking-card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--r-lg); overflow: hidden;
+}
+.ranking-head {
+  padding: 1rem 1.2rem; border-bottom: 1px solid var(--border-soft);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.ranking-head h3 { font-size: 1.05rem; display: flex; align-items: center; gap: .5rem; }
+.ranking-head h3 i { color: var(--warning); }
+.ranking-head .tab { font-size: .72rem; color: var(--text-secondary); }
+.ranking-list { display: flex; flex-direction: column; }
+.rank-item {
+  display: flex; align-items: center; gap: .8rem;
+  padding: .8rem 1.2rem; border-bottom: 1px solid var(--border-soft);
+  transition: background .2s; cursor: pointer;
+}
+.rank-item:last-child { border-bottom: none; }
+.rank-item:hover { background: rgba(8,123,255,.08); }
+.rank-item .num {
+  flex-shrink: 0; width: 28px; height: 28px; border-radius: var(--r-sm);
+  display: grid; place-items: center; font-family: var(--font-display); font-weight: 700; font-size: .85rem;
+  background: rgba(145,165,193,.12); color: var(--text-secondary);
+}
+.rank-item.top .num { background: var(--gradient-brand); color: #fff; }
+.rank-item .thumb {
+  flex-shrink: 0; width: 44px; height: 44px; border-radius: var(--r-sm);
+  overflow: hidden; position: relative;
+}
+.rank-item .thumb .placeholder { position: absolute; inset: 0; }
+.rank-item .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.rank-item .info { flex: 1; min-width: 0; }
+.rank-item .info h4 {
+  font-family: var(--font-sans); font-weight: 600; font-size: .88rem; line-height: 1.3;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text-primary);
+}
+.rank-item .info .meta { font-size: .74rem; color: var(--text-secondary); display: flex; align-items: center; gap: .3rem; margin-top: .15rem; }
+.rank-item .info .meta i { color: var(--electric-blue); font-size: .72rem; }
+.rank-item .dl { font-size: .78rem; color: var(--cyan); font-weight: 600; white-space: nowrap; }
+
+/* ---------- Filtros compactos (páginas de categoría) ---------- */
+.filter-bar {
+  display: flex; flex-wrap: wrap; gap: .6rem; align-items: center;
+  padding: 1rem; border-radius: var(--r-lg);
+  background: var(--card); border: 1px solid var(--border); margin-bottom: 1.5rem;
+}
+.filter-bar .fb-group { display: flex; align-items: center; gap: .5rem; }
+.filter-bar label { font-size: .78rem; color: var(--text-secondary); }
+.filter-bar select {
+  padding: .45rem .8rem; border-radius: var(--r-sm);
+  background: var(--bg-secondary); border: 1px solid var(--border);
+  color: var(--text-primary); font-size: .85rem; cursor: pointer;
+}
+.filter-bar select:focus { border-color: var(--electric-blue); }
+.filter-bar .fb-search {
+  flex: 1; min-width: 180px; display: flex; align-items: center; gap: .5rem;
+  padding: .45rem .8rem; border-radius: var(--r-sm);
+  background: var(--bg-secondary); border: 1px solid var(--border);
+}
+.filter-bar .fb-search i { color: var(--text-secondary); }
+.filter-bar .fb-search input { flex: 1; font-size: .85rem; }
+.filter-bar .fb-search input::placeholder { color: var(--text-secondary); }

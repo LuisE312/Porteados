@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apps — Porteados, plataforma gaming de distribución digital.">
+  <meta name="theme-color" content="#050B16">
+  <title>Apps · Porteados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/home.css">
+  <link rel="stylesheet" href="../css/cards.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  
+  <link rel="icon" type="image/svg+xml" href="../assets/images/logo/logo.svg">
+</head>
+<body>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="../index.html" data-nav data-href="index.html" aria-label="Inicio Porteados">
+        <span data-logo></span>
+        <span class="brand-name" data-brand>Porteados</span>
+      </a>
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a data-nav data-href="index.html" href="../index.html">Inicio</a>
+        <a data-nav data-href="pages/apps.html" href="../pages/apps.html">Apps</a>
+        <a data-nav data-href="pages/juegos.html" href="../pages/juegos.html">Juegos</a>
+        <a data-nav data-href="pages/ports.html" href="../pages/ports.html">Ports</a>
+        <a data-nav data-href="pages/mods.html" href="../pages/mods.html">Mods</a>
+        <a data-nav data-href="pages/herramientas.html" href="../pages/herramientas.html">Herramientas</a>
+        <a data-nav data-href="pages/nube.html" href="../pages/nube.html">Nube</a>
+      </nav>
+      <form class="nav-search" role="search" onsubmit="return false">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" placeholder="Buscar contenido..." data-search-input data-nav-search aria-label="Buscar">
+        </div>
+      </form>
+      <div class="nav-actions">
+        <span data-user-slot>
+          <a class="btn btn-primary" href="../pages/login.html"><i class="fa-solid fa-right-to-bracket"></i> Iniciar sesión</a>
+        </span>
+        <a class="fav-nav-btn" href="../pages/favoritos.html" aria-label="Favoritos" title="Favoritos"><i class="fa-solid fa-heart"></i><span class="fav-badge" data-fav-count style="display:none">0</span></a>
+        <button class="theme-toggle" data-theme-toggle aria-label="Cambiar tema">
+          <i class="fa-solid fa-moon icon-moon"></i><i class="fa-solid fa-sun icon-sun"></i>
+        </button>
+        <button class="nav-burger" data-burger aria-label="Abrir menú"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" data-mobile-overlay></div>
+  <aside class="mobile-panel" data-mobile-panel aria-label="Menú móvil">
+    <div class="mobile-panel-head">
+      <div class="brand-row"><span data-logo></span><span class="brand-name" data-brand>Porteados</span></div>
+      <button class="mobile-close" data-mobile-close aria-label="Cerrar menú"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-menu">
+      <a data-nav data-href="index.html" href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a data-nav data-href="pages/apps.html" href="../pages/apps.html"><i class="fa-brands fa-android"></i> Apps</a>
+      <a data-nav data-href="pages/juegos.html" href="../pages/juegos.html"><i class="fa-solid fa-gamepad"></i> Juegos</a>
+      <a data-nav data-href="pages/ports.html" href="../pages/ports.html"><i class="fa-solid fa-arrows-rotate"></i> Ports</a>
+      <a data-nav data-href="pages/mods.html" href="../pages/mods.html"><i class="fa-solid fa-puzzle-piece"></i> Mods</a>
+      <a data-nav data-href="pages/herramientas.html" href="../pages/herramientas.html"><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas</a>
+      <a data-nav data-href="pages/nube.html" href="../pages/nube.html"><i class="fa-solid fa-cloud"></i> Nube</a>
+      <a data-nav data-href="pages/favoritos.html" href="../pages/favoritos.html"><i class="fa-solid fa-heart"></i> Favoritos</a>
+      <a data-nav data-href="pages/login.html" href="../pages/login.html"><i class="fa-solid fa-right-to-bracket"></i> Iniciar sesión</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html" data-nav data-href="index.html">Inicio</a><i class="fa-solid fa-chevron-right"></i><span>Apps</span></div>
+        <div class="ph-inner">
+          <div class="ph-icon"><i class="fa-brands fa-android"></i></div>
+          <div>
+            <h1>Apps</h1>
+            <p>Aplicaciones para Android, iOS, productividad, comunicación, multimedia y personalización.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+      <div class="container"><div class="subtabs">
+          <button class="subtab active" data-tab="Todas">Todas</button>
+          <button class="subtab" data-tab="Android">Android</button>
+          <button class="subtab" data-tab="iOS">iOS</button>
+          <button class="subtab" data-tab="Productividad">Productividad</button>
+          <button class="subtab" data-tab="Comunicación">Comunicación</button>
+          <button class="subtab" data-tab="Multimedia">Multimedia</button>
+          <button class="subtab" data-tab="Personalización">Personalización</button>
+      </div></div>
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="fb-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Filtrar en esta categoría..." data-search-input>
+          </div>
+          <div class="fb-group">
+            <label for="fplat">Plataforma:</label>
+            <select id="fplat" data-platform-filter>
+              <option value="all">Todas</option>
+              <option value="android">Android</option>
+              <option value="ios">iOS</option>
+              <option value="pc">PC</option>
+              <option value="multi">Multi</option>
+            </select>
+          </div>
+          <div class="fb-group">
+            <label for="fsort">Ordenar:</label>
+            <select id="fsort" data-sort>
+              <option value="date">Más recientes</option>
+              <option value="popular">Más populares</option>
+              <option value="rating">Mejor valorados</option>
+              <option value="az">A - Z</option>
+              <option value="za">Z - A</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="cards-grid" data-latest data-cat-type="app">
+          <!-- content.js pinta aquí las tarjetas (filtradas por tipo en páginas de categoría) -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-row"><span data-logo></span><span class="brand-name" data-brand>Porteados</span></div>
+          <p>Plataforma de distribución digital de apps, juegos, ports, mods y herramientas. Contenido verificado y organizado para la comunidad gaming.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Plataforma</h4>
+          <ul>
+            <li><a data-nav data-href="pages/apps.html" href="../pages/apps.html">Apps</a></li>
+            <li><a data-nav data-href="pages/juegos.html" href="../pages/juegos.html">Juegos</a></li>
+            <li><a data-nav data-href="pages/ports.html" href="../pages/ports.html">Ports</a></li>
+            <li><a data-nav data-href="pages/mods.html" href="../pages/mods.html">Mods</a></li>
+            <li><a data-nav data-href="pages/herramientas.html" href="../pages/herramientas.html">Herramientas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Cuenta</h4>
+          <ul>
+            <li><a data-nav data-href="pages/login.html" href="../pages/login.html">Iniciar sesión</a></li>
+            <li><a data-nav data-href="pages/perfil.html" href="../pages/perfil.html">Mi perfil</a></li>
+            <li><a data-nav data-href="pages/favoritos.html" href="../pages/favoritos.html">Favoritos</a></li>
+            <li><a data-nav data-href="pages/nube.html" href="../pages/nube.html">Porteados Cloud</a></li>
+            <li><a data-nav data-href="pages/buscar.html" href="../pages/buscar.html">Buscar</a></li>
+            <li><a data-nav data-href="admin/index.html" href="../admin/index.html">Panel admin</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Términos de uso</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Licencias y distribución</a></li>
+            <li><a href="#">Reportar contenido</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-disclaimer">
+        <i class="fa-solid fa-circle-info"></i> Porteados es una plataforma de demostración. Todo el contenido mostrado es ficticio y se presenta con fines ilustrativos. Los archivos definitivos deberán proceder de fuentes legítimas y contar con los permisos de distribución correspondientes.
+      </p>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year></span> <span data-brand>Porteados</span> · Todos los derechos reservados.</span>
+        <span class="legal"><a href="#">Términos</a><a href="#">Privacidad</a><a href="#">Licencias</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/branding.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/content.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/filters.js"></script>
+  <script src="../js/users.js"></script>
+  
+  <script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" role="img" aria-label="Personaje gaming futurista (placeholder)">
+  <!-- Placeholder reemplazable: silueta abstracta de personaje futurista.
+       Sustituir por ilustración anime definitiva en assets/images/banners/hero-character.svg -->
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00CFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#087BFF" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="50%" cy="40%" r="60%">
+      <stop stop-color="#00CFFF" stop-opacity="0.35"/><stop offset="1" stop-color="#00CFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#aura)"/>
+  <!-- Cabeza con casco -->
+  <path d="M170 70c0-22 16-38 40-38s40 16 40 38c0 14-6 24-16 30l4 18h-56l4-18c-10-6-16-16-16-30Z"
+        fill="rgba(8,123,255,0.18)" stroke="url(#hg)" stroke-width="2.5"/>
+  <!-- Visor -->
+  <path d="M176 78h68v12c0 10-8 18-18 18h-32c-10 0-18-8-18-18Z" fill="rgba(0,207,255,0.25)" stroke="url(#hg)" stroke-width="2"/>
+  <line x1="180" y1="86" x2="240" y2="86" stroke="#00CFFF" stroke-width="1.5" opacity="0.7"/>
+  <!-- Cuerpo / armadura -->
+  <path d="M150 130h100l-6 60c-2 14-14 24-28 24h-32c-14 0-26-10-28-24Z"
+        fill="rgba(8,123,255,0.12)" stroke="url(#hg)" stroke-width="2.5"/>
+  <!-- Líneas energéticas -->
+  <path d="M165 150h70M165 166h70M165 182h50" stroke="url(#hg)" stroke-width="1.6" opacity="0.6"/>
+  <!-- Brazo con dispositivo -->
+  <path d="M250 140l30 10-6 40-28-8Z" fill="rgba(0,207,255,0.15)" stroke="url(#hg)" stroke-width="2"/>
+  <circle cx="276" cy="158" r="5" fill="#00CFFF"/>
+  <!-- Partículas -->
+  <circle cx="90" cy="60" r="2" fill="#00CFFF" opacity="0.6"/>
+  <circle cx="320" cy="80" r="3" fill="#087BFF" opacity="0.5"/>
+  <circle cx="60" cy="200" r="2" fill="#00CFFF" opacity="0.5"/>
+  <circle cx="340" cy="220" r="2.5" fill="#087BFF" opacity="0.5"/>
+</svg>

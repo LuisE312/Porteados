@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Porteados — Biblioteca digital de apps, juegos, ports, mods y herramientas. Plataforma gaming de distribución de contenido verificado.">
+  <meta name="theme-color" content="#050B16">
+  <title>Porteados · Plataforma Gaming y Distribución Digital</title>
+
+  <!-- Google Fonts: Inter (cuerpo) + Orbitron (títulos tecnológicos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer">
+
+  <!-- Hojas de estilo (separación de responsabilidades) -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/logo.svg">
+</head>
+<body>
+
+  <!-- ============ NAVBAR STICKY ============ -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="index.html" data-nav data-href="index.html" aria-label="Inicio Porteados">
+        <span data-logo></span>
+        <span class="brand-name" data-brand>Porteados</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a data-nav data-href="index.html" href="index.html">Inicio</a>
+        <a data-nav data-href="pages/apps.html" href="pages/apps.html">Apps</a>
+        <a data-nav data-href="pages/juegos.html" href="pages/juegos.html">Juegos</a>
+        <a data-nav data-href="pages/ports.html" href="pages/ports.html">Ports</a>
+        <a data-nav data-href="pages/mods.html" href="pages/mods.html">Mods</a>
+        <a data-nav data-href="pages/herramientas.html" href="pages/herramientas.html">Herramientas</a>
+        <a data-nav data-href="pages/nube.html" href="pages/nube.html">Nube</a>
+      </nav>
+
+      <!-- Buscador compacto (Enter → búsqueda global en buscar.html) -->
+      <form class="nav-search" role="search" onsubmit="return false">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input type="search" placeholder="Buscar contenido..." data-search-input data-nav-search aria-label="Buscar">
+        </div>
+      </form>
+
+      <div class="nav-actions">
+        <span data-user-slot>
+          <a class="btn btn-primary" href="pages/login.html"><i class="fa-solid fa-right-to-bracket"></i> Iniciar sesión</a>
+        </span>
+        <a class="fav-nav-btn" href="pages/favoritos.html" aria-label="Favoritos" title="Favoritos"><i class="fa-solid fa-heart"></i><span class="fav-badge" data-fav-count style="display:none">0</span></a>
+        <button class="theme-toggle" data-theme-toggle aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+          <i class="fa-solid fa-moon icon-moon"></i>
+          <i class="fa-solid fa-sun icon-sun"></i>
+        </button>
+        <button class="nav-burger" data-burger aria-label="Abrir menú" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ PANEL MÓVIL OFF-CANVAS ============ -->
+  <div class="mobile-overlay" data-mobile-overlay></div>
+  <aside class="mobile-panel" data-mobile-panel aria-label="Menú móvil">
+    <div class="mobile-panel-head">
+      <div class="brand-row"><span data-logo></span><span class="brand-name" data-brand>Porteados</span></div>
+      <button class="mobile-close" data-mobile-close aria-label="Cerrar menú"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <nav class="mobile-menu" aria-label="Navegación móvil">
+      <a data-nav data-href="index.html" href="index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+      <a data-nav data-href="pages/apps.html" href="pages/apps.html"><i class="fa-brands fa-android"></i> Apps</a>
+      <a data-nav data-href="pages/juegos.html" href="pages/juegos.html"><i class="fa-solid fa-gamepad"></i> Juegos</a>
+      <a data-nav data-href="pages/ports.html" href="pages/ports.html"><i class="fa-solid fa-arrows-rotate"></i> Ports</a>
+      <a data-nav data-href="pages/mods.html" href="pages/mods.html"><i class="fa-solid fa-puzzle-piece"></i> Mods</a>
+      <a data-nav data-href="pages/herramientas.html" href="pages/herramientas.html"><i class="fa-solid fa-screwdriver-wrench"></i> Herramientas</a>
+      <a data-nav data-href="pages/nube.html" href="pages/nube.html"><i class="fa-solid fa-cloud"></i> Nube</a>
+      <a data-nav data-href="pages/favoritos.html" href="pages/favoritos.html"><i class="fa-solid fa-heart"></i> Favoritos</a>
+      <a data-nav data-href="pages/login.html" href="pages/login.html"><i class="fa-solid fa-right-to-bracket"></i> Iniciar sesión</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span> Distribución digital · Contenido verificado</span>
+          <h1>Tu biblioteca gaming<br><span class="grad">de apps, juegos y ports</span></h1>
+          <p class="lead">Explora, descarga y organiza aplicaciones, videojuegos, ports, mods y herramientas digitales. Todo en un solo lugar, con navegación rápida y contenido procedente de fuentes legítimas.</p>
+
+          <form class="hero-search" role="search" onsubmit="return false" data-hero-search>
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="search" placeholder="Busca apps, juegos, mods..." data-search-input aria-label="Buscar en Porteados">
+              <button type="submit"><i class="fa-solid fa-arrow-right"></i> Buscar</button>
+            </div>
+            <div class="popular-searches" data-popular>
+              <!-- Pintado por content.js -->
+            </div>
+          </form>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="pages/juegos.html"><i class="fa-solid fa-gamepad"></i> Explorar juegos</a>
+            <a class="btn btn-ghost" href="#categorias"><i class="fa-solid fa-grip"></i> Ver categorías</a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="art-frame">
+            <div class="silhouette">
+              <!-- Placeholder reemplazable: personaje gaming futurista.
+                   Sustituye el src por la ilustración definitiva. -->
+              <img src="assets/images/banners/hero-character.svg" alt="Personaje gaming futurista" loading="lazy">
+            </div>
+            <span class="art-tag">Ilustración demo · reemplazable</span>
+          </div>
+          <div class="float-badge">
+            <i class="fa-solid fa-bolt"></i>
+            <div><div class="num">+5.6K</div><div class="lbl">Recursos</div></div>
+          </div>
+          <div class="float-badge alt">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div><div class="num">100%</div><div class="lbl">Verificado</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORÍAS DESTACADAS ============ -->
+    <section class="section" id="categorias">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Categorías</span>
+            <h2>Explora por categoría</h2>
+            <p class="subtitle">Encuentra rápidamente lo que buscas dentro de nuestra biblioteca organizada.</p>
+          </div>
+          <a class="more" href="pages/apps.html">Ver todas <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="cat-grid" data-categories>
+          <!-- Pintado por content.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ÚLTIMOS CONTENIDOS + RANKING ============ -->
+    <section class="section" id="ultimos" style="padding-top:0">
+      <div class="container home-layout">
+        <div class="home-main">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Novedades</span>
+              <h2>Últimos contenidos</h2>
+              <p class="subtitle">Las publicaciones más recientes de la plataforma.</p>
+            </div>
+            <a class="more" href="pages/juegos.html">Ver más <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="cards-grid" data-latest>
+            <!-- Pintado por content.js -->
+          </div>
+        </div>
+
+        <aside class="home-aside">
+          <div class="ranking-card">
+            <div class="ranking-head">
+              <h3><i class="fa-solid fa-fire"></i> Más descargados</h3>
+              <span class="tab">Top 6</span>
+            </div>
+            <div class="ranking-list" data-ranking>
+              <!-- Pintado por content.js -->
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ BENEFICIOS ============ -->
+    <section class="section" id="beneficios" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Por qué Porteados</span>
+            <h2>Beneficios de la plataforma</h2>
+          </div>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="b-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Descargas rápidas</h3>
+            <p>Infraestructura optimizada con mirrors y enlaces directos para tiempos de descarga mínimos.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="b-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Contenido verificado</h3>
+            <p>Cada publicación pasa por revisión y respeta licencias y derechos de distribución.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="b-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+            <h3>Biblioteca digital</h3>
+            <p>Organiza tus favoritos y descargas en una biblioteca personal accesible desde cualquier dispositivo.</p>
+          </div>
+          <div class="benefit-card">
+            <div class="b-icon"><i class="fa-solid fa-folder-tree"></i></div>
+            <h3>Organización de archivos</h3>
+            <p>Categorías, etiquetas, versiones e historial para mantener todo ordenado y localizable.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BANNER NUBE ============ -->
+    <section class="section" id="nube-banner" style="padding-top:0">
+      <div class="container">
+        <div class="cloud-banner">
+          <div class="cb-copy">
+            <span class="eyebrow">Porteados Cloud</span>
+            <h2>Tu biblioteca personal en la nube</h2>
+            <p>Sube, organiza y comparte tus archivos mediante enlaces privados. Almacenamiento integrado para tus apps, mods y proyectos digitales. (Disponible próximamente.)</p>
+            <div class="cb-actions">
+              <a class="btn btn-primary" href="pages/nube.html"><i class="fa-solid fa-cloud"></i> Acceder a la Nube</a>
+              <a class="btn btn-ghost" href="pages/perfil.html"><i class="fa-solid fa-circle-info"></i> Saber más</a>
+            </div>
+          </div>
+          <div class="cb-art">
+            <div class="cloud-illus"><i class="fa-solid fa-cloud"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-row">
+            <span data-logo></span>
+            <span class="brand-name" data-brand>Porteados</span>
+          </div>
+          <p>Plataforma de distribución digital de apps, juegos, ports, mods y herramientas. Contenido verificado y organizado para la comunidad gaming.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Plataforma</h4>
+          <ul>
+            <li><a data-nav data-href="pages/apps.html" href="pages/apps.html">Apps</a></li>
+            <li><a data-nav data-href="pages/juegos.html" href="pages/juegos.html">Juegos</a></li>
+            <li><a data-nav data-href="pages/ports.html" href="pages/ports.html">Ports</a></li>
+            <li><a data-nav data-href="pages/mods.html" href="pages/mods.html">Mods</a></li>
+            <li><a data-nav data-href="pages/herramientas.html" href="pages/herramientas.html">Herramientas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Cuenta</h4>
+          <ul>
+            <li><a data-nav data-href="pages/login.html" href="pages/login.html">Iniciar sesión</a></li>
+            <li><a data-nav data-href="pages/perfil.html" href="pages/perfil.html">Mi perfil</a></li>
+            <li><a data-nav data-href="pages/favoritos.html" href="pages/favoritos.html">Favoritos</a></li>
+            <li><a data-nav data-href="pages/nube.html" href="pages/nube.html">Porteados Cloud</a></li>
+            <li><a data-nav data-href="pages/buscar.html" href="pages/buscar.html">Buscar</a></li>
+            <li><a data-nav data-href="admin/index.html" href="admin/index.html">Panel admin</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Términos de uso</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Licencias y distribución</a></li>
+            <li><a href="#">Reportar contenido</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-disclaimer">
+        <i class="fa-solid fa-circle-info"></i> Porteados es una plataforma de demostración. Todo el contenido mostrado es ficticio y se presenta con fines ilustrativos. Los archivos definitivos deberán proceder de fuentes legítimas y contar con los permisos de distribución correspondientes. No se realizan descargas reales en esta fase.
+      </p>
+
+      <div class="footer-bottom">
+        <span>© <span data-year></span> <span data-brand>Porteados</span> · Todos los derechos reservados.</span>
+        <span class="legal">
+          <a href="#">Términos</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Licencias</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SCRIPTS (orden: api → config → módulos → main) ============ -->
+  <script src="js/api.js"></script>
+  <script src="js/branding.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/users.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+/* ============================================================
+   responsive.css — Adaptabilidad móvil / tablet / desktop
+   ============================================================ */
+
+/* ---------- Tablet (<= 1024px) ---------- */
+@media (max-width: 1024px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-art { order: -1; max-width: 520px; margin-inline: auto; width: 100%; }
+  .cat-grid { grid-template-columns: repeat(3, 1fr); }
+  .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+  .cards-grid { grid-template-columns: repeat(3, 1fr); }
+  .home-layout { grid-template-columns: 1fr; }
+  .home-aside { position: static; order: 2; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem 1.5rem; }
+  .cloud-banner { grid-template-columns: 1fr; }
+  .cloud-banner .cb-art { order: -1; }
+}
+
+/* ---------- Tablet pequeña (<= 860px): menú se compacta ---------- */
+@media (max-width: 860px) {
+  .nav-menu, .nav-search { display: none; }
+  .nav-burger { display: flex; }
+  .nav-actions .btn-primary { display: none; }
+  .nav-actions .theme-toggle { margin-left: auto; }
+}
+
+/* ---------- Móvil (<= 640px) ---------- */
+@media (max-width: 640px) {
+  :root { --nav-h: 60px; }
+  .container { padding-inline: 1rem; }
+
+  .hero-search .search-box { flex-wrap: wrap; }
+  .hero-search .search-box button { width: 100%; margin-top: .4rem; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .btn { width: 100%; }
+
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+  .benefits-grid { grid-template-columns: 1fr; }
+  .cards-grid, .cards-grid.cols-3 { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
+
+  .section-head { flex-direction: column; align-items: flex-start; }
+  .section-head a.more { align-self: flex-start; }
+
+  .cc-body { padding: .7rem .8rem .8rem; }
+  .cc-body .cc-foot { flex-wrap: wrap; }
+  .cc-body .cc-foot .btn { flex: 1 1 100%; }
+
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .footer-bottom .legal a { margin-left: 0; margin-right: 1rem; }
+
+  .cloud-banner { padding: 1.5rem; }
+  .cloud-banner .cb-art .cloud-illus { width: 130px; height: 130px; }
+  .cloud-banner .cb-art .cloud-illus i { font-size: 3rem; }
+}
+
+/* ---------- Móvil pequeño (<= 420px) ---------- */
+@media (max-width: 420px) {
+  .cards-grid, .cards-grid.cols-3 { grid-template-columns: 1fr; }
+  .cat-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 1.8rem; }
+}
+
+/* ---------- Movimiento reducido (accesibilidad) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "platform": "Porteados",
+    "version": "demo-2.0",
+    "nota": "Datos de demostración. Ningún archivo es descargable realmente en esta fase."
+  },
+  "categories": [
+    { "id": "apps-android",    "label": "Apps Android",          "icon": "fa-brands fa-android",   "count": 1280, "href": "pages/apps.html", "alt": false },
+    { "id": "apps-ios",        "label": "Apps iOS",               "icon": "fa-brands fa-apple",     "count": 640,  "href": "pages/apps.html", "alt": true },
+    { "id": "juegos-android",  "label": "Juegos Android",         "icon": "fa-solid fa-gamepad",    "count": 2150, "href": "pages/juegos.html", "alt": false },
+    { "id": "juegos-pc",       "label": "Juegos PC",              "icon": "fa-solid fa-desktop",    "count": 980,  "href": "pages/juegos.html", "alt": true },
+    { "id": "ports",           "label": "Ports",                  "icon": "fa-solid fa-arrows-rotate", "count": 320, "href": "pages/ports.html", "alt": false },
+    { "id": "mods",            "label": "Mods",                   "icon": "fa-solid fa-puzzle-piece", "count": 540, "href": "pages/mods.html", "alt": true },
+    { "id": "temas",           "label": "Temas y personalización","icon": "fa-solid fa-palette",    "count": 410,  "href": "pages/apps.html", "alt": false },
+    { "id": "herramientas",    "label": "Herramientas",           "icon": "fa-solid fa-screwdriver-wrench", "count": 290, "href": "pages/herramientas.html", "alt": true },
+    { "id": "mas",             "label": "Más categorías",         "icon": "fa-solid fa-grip",       "count": 0,    "href": "#", "alt": false }
+  ],
+  "popularSearches": ["Nebula Quest", "Mods HD", "Launchers", "Ports PC", "VPN", "RPG"],
+  "contents": [
+    {
+      "id": "c001", "name": "Nebula Quest", "type": "juego",
+      "category": "Juegos PC", "categoryId": "juegos-pc",
+      "developer": "Starlight Studios", "version": "2.4.1", "size": "3.2 GB",
+      "date": "2026-11-28", "rating": 4.8, "downloads": 184200, "platform": "PC",
+      "cover": "", "license": "Distribución autorizada", "tag": "Acción/RPG",
+      "tags": ["PC", "Acción", "RPG", "Aventura"],
+      "description": "Aventura espacial de mundo abierto con combates por turnos y exploración planetaria. Recorre galaxias, recluta aliados y descubre el misterio de la Nebulosa Oscura en una campaña de más de 40 horas.",
+      "requirements": "Windows 10/11 64-bit · Intel i5-8400 · 8 GB RAM · GTX 1060 · 35 GB SSD",
+      "compatibility": ["Windows 10", "Windows 11", "Steam Deck"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "2.4.1", "date": "2026-11-28", "changes": "Parche de estabilidad y corrección de quest 'Núcleo Drakon'." },
+        { "version": "2.4.0", "date": "2026-11-10", "changes": "Nueva expansión 'Eclipse Estelar' con 12 misiones." },
+        { "version": "2.3.0", "date": "2026-09-22", "changes": "Modo cooperativo para 4 jugadores." }
+      ],
+      "security": "Firmado digitalmente. Sin telemetry intrusiva. Verificado sin malware.",
+      "downloadable": true
+    },
+    {
+      "id": "c008", "name": "Echoes RPG", "type": "juego",
+      "category": "Juegos PC", "categoryId": "juegos-pc",
+      "developer": "Mythic Games", "version": "1.12.0", "size": "12 GB",
+      "date": "2026-11-10", "rating": 4.8, "downloads": 87400, "platform": "PC",
+      "cover": "", "license": "Distribución autorizada", "tag": "RPG",
+      "tags": ["PC", "RPG", "Aventura"],
+      "description": "RPG de fantasía oscura con sistema de clases híbridas y narrativa ramificada. Cada decisión moldea el mundo de Eryndor y el destino de tus compañeros.",
+      "requirements": "Windows 10 64-bit · Intel i5-7400 · 12 GB RAM · GTX 1050 Ti · 20 GB",
+      "compatibility": ["Windows 10", "Windows 11", "Linux (Proton)"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "1.12.0", "date": "2026-11-10", "changes": "Rebalanceo de clases y nuevo jefe 'El Vacío'." },
+        { "version": "1.11.0", "date": "2026-10-05", "changes": "Acto III ampliado con 8 misiones secundarias." }
+      ],
+      "security": "Verificado. Sin DRM invasivo. Requiere conexión solo para activación inicial.",
+      "downloadable": true
+    },
+    {
+      "id": "c009", "name": "Storm Tactics", "type": "juego",
+      "category": "Juegos PC", "categoryId": "juegos-pc",
+      "developer": "Iron Grid", "version": "3.0.2", "size": "8.5 GB",
+      "date": "2026-11-02", "rating": 4.5, "downloads": 62100, "platform": "PC",
+      "cover": "", "license": "Distribución autorizada", "tag": "Estrategia",
+      "tags": ["PC", "Estrategia", "Simulación"],
+      "description": "Estrategia en tiempo real con batallas masivas de hasta 500 unidades. Gestiona recursos, investigación y diplomacia en campañas dinámicas.",
+      "requirements": "Windows 10 64-bit · Intel i3-8100 · 6 GB RAM · GTX 950 · 10 GB",
+      "compatibility": ["Windows 10", "Windows 11"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "3.0.2", "date": "2026-11-02", "changes": "Corrección de pathfinding en mapas grandes." },
+        { "version": "3.0.0", "date": "2026-10-15", "changes": "Lanzamiento del modo multijugador 8 jugadores." }
+      ],
+      "security": "Anti-cheat integrado. Sin recolección de datos personales.",
+      "downloadable": true
+    },
+    {
+      "id": "c003", "name": "Drift Legends", "type": "juego",
+      "category": "Juegos Android", "categoryId": "juegos-android",
+      "developer": "Apex Mobile", "version": "5.1.2", "size": "420 MB",
+      "date": "2026-11-22", "rating": 4.7, "downloads": 256000, "platform": "Android",
+      "cover": "", "license": "Distribución autorizada", "tag": "Carreras",
+      "tags": ["Android", "Simulación", "Acción"],
+      "description": "Simulador de drifting con física realista, 60 vehículos licenciados y 24 circuitos. Compite online y personaliza tu garaje.",
+      "requirements": "Android 8.0+ · 3 GB RAM · 500 MB libres",
+      "compatibility": ["Android 8.0+", "Android 9", "Android 10", "Android 11", "Android 12+"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "5.1.2", "date": "2026-11-22", "changes": "Nuevo coche Skyline GT-R y circuito Tokio Nocturno." },
+        { "version": "5.1.0", "date": "2026-10-30", "changes": "Modo torneo estacional." }
+      ],
+      "security": "APK firmado. Sin anuncios intrusivos. Permisos mínimos.",
+      "downloadable": true
+    },
+    {
+      "id": "c010", "name": "Battle Royale X", "type": "juego",
+      "category": "Juegos Android", "categoryId": "juegos-android",
+      "developer": "NovaPlay", "version": "8.2.0", "size": "1.1 GB",
+      "date": "2026-11-18", "rating": 4.3, "downloads": 410000, "platform": "Android",
+      "cover": "", "license": "Distribución autorizada", "tag": "Acción",
+      "tags": ["Android", "Acción"],
+      "description": "Battle royale de 100 jugadores con mapa de 8 km², construcción táctica y arsenales personalizables. Partidas de 10 minutos.",
+      "requirements": "Android 9.0+ · 4 GB RAM · 1.5 GB libres",
+      "compatibility": ["Android 9.0+", "Android 10", "Android 11", "Android 12+"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "8.2.0", "date": "2026-11-18", "changes": "Temporada 12: nuevo mapa 'Desierto Rojo'." },
+        { "version": "8.1.0", "date": "2026-10-20", "changes": "Modo squads de 4 y nuevo pase de batalla." }
+      ],
+      "security": "Anti-cheat cliente. Política de privacidad verificada.",
+      "downloadable": true
+    },
+    {
+      "id": "c011", "name": "Puzzle Quest Saga", "type": "juego",
+      "category": "Juegos Android", "categoryId": "juegos-android",
+      "developer": "MindLoom", "version": "2.0.4", "size": "95 MB",
+      "date": "2026-10-29", "rating": 4.6, "downloads": 138000, "platform": "Android",
+      "cover": "", "license": "Freeware", "tag": "Aventura",
+      "tags": ["Android", "Aventura", "Estrategia"],
+      "description": "Aventura de puzles con 200 niveles, mecánicas de emparejar y una historia encantadora. Sin temporizadores ni pagos obligatorios.",
+      "requirements": "Android 7.0+ · 2 GB RAM · 150 MB libres",
+      "compatibility": ["Android 7.0+", "Android 8", "Android 9", "Android 10", "Android 11", "Android 12+"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "2.0.4", "date": "2026-10-29", "changes": "50 nuevos niveles y modo diario." },
+        { "version": "2.0.0", "date": "2026-09-01", "changes": "Rediseño completo y modo historia expandido." }
+      ],
+      "security": "Sin anuncios. Sin compras integradas. Sin permisos de red innecesarios.",
+      "downloadable": true
+    },
+    {
+      "id": "c004", "name": "Aurora Launcher", "type": "app",
+      "category": "Apps Android", "categoryId": "apps-android",
+      "developer": "Aurora Team", "version": "3.0.4", "size": "18 MB",
+      "date": "2026-11-20", "rating": 4.5, "downloads": 311000, "platform": "Android",
+      "cover": "", "license": "GPLv3", "tag": "Personalización",
+      "tags": ["Android", "Personalización", "Productividad"],
+      "description": "Launcher ligero y fluido con gestos personalizados, temas dinámicos y cajón de apps inteligente. Código abierto y sin telemetría.",
+      "requirements": "Android 8.0+ · 2 GB RAM",
+      "compatibility": ["Android 8.0+", "Android 9", "Android 10", "Android 11", "Android 12+"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "3.0.4", "date": "2026-11-20", "changes": "Nuevo tema 'Glass' y corrección de widgets." },
+        { "version": "3.0.0", "date": "2026-10-10", "changes": "Reescritura del motor de animaciones." }
+      ],
+      "security": "Código abierto (GPLv3). Sin permisos innecesarios. Auditoría comunitaria.",
+      "downloadable": true
+    },
+    {
+      "id": "c012", "name": "QuickNote Pro", "type": "app",
+      "category": "Apps Android", "categoryId": "apps-android",
+      "developer": "Folded", "version": "4.2.1", "size": "12 MB",
+      "date": "2026-11-12", "rating": 4.4, "downloads": 96000, "platform": "Android",
+      "cover": "", "license": "Freeware", "tag": "Productividad",
+      "tags": ["Android", "Productividad"],
+      "description": "Bloc de notas rápido con markdown, sincronización local, etiquetas y modo offline. Ideal para capturar ideas al instante.",
+      "requirements": "Android 7.0+ · 1 GB RAM",
+      "compatibility": ["Android 7.0+", "Android 8", "Android 9", "Android 10", "Android 11", "Android 12+"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "4.2.1", "date": "2026-11-12", "changes": "Soporte para checklist anidadas." },
+        { "version": "4.2.0", "date": "2026-10-25", "changes": "Exportación a PDF y temas oscuros." }
+      ],
+      "security": "Datos solo en dispositivo. Sin servidores externos.",
+      "downloadable": true
+    },
+    {
+      "id": "c013", "name": "MediaCast", "type": "app",
+      "category": "Apps Android", "categoryId": "apps-android",
+      "developer": "Streamline", "version": "6.0.0", "size": "28 MB",
+      "date": "2026-11-05", "rating": 4.2, "downloads": 154000, "platform": "Android",
+      "cover": "", "license": "Freeware", "tag": "Multimedia",
+      "tags": ["Android", "Multimedia"],
+      "description": "Reproductor multimedia todo-en-uno con soporte para Chromecast, ecualizador y biblioteca inteligente. Reproduce cualquier formato.",
+      "requirements": "Android 8.0+ · 2 GB RAM",
+      "compatibility": ["Android 8.0+", "Android 9", "Android 10", "Android 11", "Android 12+"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "6.0.0", "date": "2026-11-05", "changes": "Nueva UI y soporte HDR en casting." },
+        { "version": "5.8.0", "date": "2026-09-18", "changes": "Soporte para audio Dolby Atmos." }
+      ],
+      "security": "Sin tracking de reproducción. Permisos de red solo para casting.",
+      "downloadable": true
+    },
+    {
+      "id": "c014", "name": "PixelPaper", "type": "app",
+      "category": "Apps iOS", "categoryId": "apps-ios",
+      "developer": "Wallware", "version": "2.1.0", "size": "22 MB",
+      "date": "2026-11-08", "rating": 4.6, "downloads": 48000, "platform": "iOS",
+      "cover": "", "license": "Freeware", "tag": "Personalización",
+      "tags": ["iOS", "Personalización"],
+      "description": "Fondos de pantalla dinámicos en pixel art con parallax y widgets personalizados. Curaduría diaria de artistas independientes.",
+      "requirements": "iOS 14+ · iPhone y iPad",
+      "compatibility": ["iOS 14", "iOS 15", "iOS 16", "iOS 17"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "2.1.0", "date": "2026-11-08", "changes": "Widgets interactivos y nuevo pack 'Retro 90s'." },
+        { "version": "2.0.0", "date": "2026-09-30", "changes": "Rediseño y soporte para Live Activities." }
+      ],
+      "security": "Sin recolección de datos. Cumple App Store Privacy Nutrition Label.",
+      "downloadable": false
+    },
+    {
+      "id": "c002", "name": "Pixel Forge", "type": "herramienta",
+      "category": "Herramientas", "categoryId": "herramientas",
+      "developer": "OpenTools", "version": "1.8.0", "size": "86 MB",
+      "date": "2026-11-25", "rating": 4.6, "downloads": 92300, "platform": "Multi",
+      "cover": "", "license": "MIT", "tag": "Desarrollo",
+      "tags": ["Multi", "PC", "Android", "Desarrollo", "Multimedia"],
+      "description": "Editor de gráficos pixel art y sprites para videojuegos. Capas, paletas indexadas, animación por frames y exportación a multiples formatos.",
+      "requirements": "Windows/Mac/Linux · 4 GB RAM · OpenGL 3.3",
+      "compatibility": ["Windows 10+", "macOS 11+", "Linux", "Android 9+ (tablet)"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "1.8.0", "date": "2026-11-25", "changes": "Soporte para paletas de 32 colores y exportación GIF." },
+        { "version": "1.7.0", "date": "2026-10-12", "changes": "Herramienta de onion skinning y atajos personalizables." }
+      ],
+      "security": "Código abierto (MIT). Sin telemetría. Binarios firmados.",
+      "downloadable": true
+    },
+    {
+      "id": "c007", "name": "Cipher VPN", "type": "herramienta",
+      "category": "Herramientas", "categoryId": "herramientas",
+      "developer": "Cipher Labs", "version": "6.3.0", "size": "42 MB",
+      "date": "2026-11-12", "rating": 4.4, "downloads": 198000, "platform": "Multi",
+      "cover": "", "license": "Freeware", "tag": "Utilidades",
+      "tags": ["Multi", "PC", "Android", "iOS", "Utilidades"],
+      "description": "VPN con cifrado de grado militar, política estricta de no-registros y 80 ubicaciones. Conexión automática en redes no confiables.",
+      "requirements": "Windows/Mac/Android/iOS · 1 GB RAM",
+      "compatibility": ["Windows 10+", "macOS 11+", "Android 8+", "iOS 14+"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "6.3.0", "date": "2026-11-12", "changes": "Protocolo WireGuard y kill switch mejorado." },
+        { "version": "6.2.0", "date": "2026-10-01", "changes": "20 nuevos servidores en Latinoamérica." }
+      ],
+      "security": "Política no-logs auditada. Cifrado AES-256. Sin venta de datos.",
+      "downloadable": true
+    },
+    {
+      "id": "c015", "name": "DevBox Suite", "type": "herramienta",
+      "category": "Herramientas", "categoryId": "herramientas",
+      "developer": "Codeline", "version": "2.5.0", "size": "150 MB",
+      "date": "2026-10-20", "rating": 4.7, "downloads": 58000, "platform": "Multi",
+      "cover": "", "license": "Distribución autorizada", "tag": "Desarrollo",
+      "tags": ["Multi", "PC", "Desarrollo", "Productividad"],
+      "description": "Entorno de desarrollo portátil con editor, terminal, gestor de paquetes y contenedores. Lleva tu stack completo en un USB.",
+      "requirements": "Windows/Mac/Linux · 8 GB RAM · 2 GB libres",
+      "compatibility": ["Windows 10+", "macOS 12+", "Linux"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "2.5.0", "date": "2026-10-20", "changes": "Integración con Docker y temas personalizados." },
+        { "version": "2.4.0", "date": "2026-09-08", "changes": "Terminal multipestaña y autocompletado IA." }
+      ],
+      "security": "Binarios firmados. Sin envío de código a servidores externos.",
+      "downloadable": true
+    },
+    {
+      "id": "c005", "name": "Shadow Realm: Port", "type": "port",
+      "category": "Ports", "categoryId": "ports",
+      "developer": "Community Ports", "version": "1.0.0-port", "size": "1.4 GB",
+      "date": "2026-11-18", "rating": 4.3, "downloads": 47800, "platform": "Android",
+      "cover": "", "license": "Fan port (no comercial)", "tag": "PC a Android",
+      "tags": ["PC a Android", "Adaptaciones", "Compatibilidad", "Requisitos", "Instrucciones de instalación"],
+      "description": "Adaptación no oficial del RPG de PC 'Shadow Realm' para dispositivos Android de gama alta. Incluye controles táctiles y soporte para mando.",
+      "requirements": "Android 10+ · Snapdragon 845+ · 6 GB RAM · 2 GB libres",
+      "compatibility": ["Android 10+ (gama alta)", "Mandos Bluetooth", "Xbox Cloud compatible"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "1.0.0-port", "date": "2026-11-18", "changes": "Lanzamiento inicial del port estable." }
+      ],
+      "security": "Port de comunidad, no oficial. Requiere el juego original. Verificado sin malware.",
+      "downloadable": false
+    },
+    {
+      "id": "c016", "name": "Crysis Mobile Port", "type": "port",
+      "category": "Ports", "categoryId": "ports",
+      "developer": "MobileFX", "version": "0.9.2-beta", "size": "2.8 GB",
+      "date": "2026-10-15", "rating": 4.0, "downloads": 31200, "platform": "Android",
+      "cover": "", "license": "Fan port (no comercial)", "tag": "Adaptaciones",
+      "tags": ["PC a Android", "Adaptaciones", "Compatibilidad", "Requisitos", "Instrucciones de instalación"],
+      "description": "Adaptación técnica de Crysis para móviles con escalado dinámico de resolución. Aún en beta: rendimiento variable según hardware.",
+      "requirements": "Android 11+ · Snapdragon 888+ · 8 GB RAM · 4 GB libres",
+      "compatibility": ["Android 11+ (flagship)", "Mandos recomendados"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "0.9.2-beta", "date": "2026-10-15", "changes": "Optimización térmica y nuevo preset gráfico 'Balance'." },
+        { "version": "0.9.0-beta", "date": "2026-09-20", "changes": "Primer build público jugable." }
+      ],
+      "security": "Beta de comunidad. Requiere archivos del juego original. Escanear antes de instalar.",
+      "downloadable": false
+    },
+    {
+      "id": "c006", "name": "HD Texture Overhaul", "type": "mod",
+      "category": "Mods", "categoryId": "mods",
+      "developer": "Modders Guild", "version": "4.2", "size": "780 MB",
+      "date": "2026-11-15", "rating": 4.9, "downloads": 134500, "platform": "PC",
+      "cover": "", "license": "Mod no oficial", "tag": "Texturas",
+      "tags": ["Mods de videojuegos", "Texturas", "Expansiones", "Personalización"],
+      "description": "Paquete de texturas en 4K que rediseña por completo los escenarios, personajes y efectos del juego base. Compatible con la versión 2.4.",
+      "requirements": "Juego base v2.4+ · 6 GB VRAM · 8 GB RAM · 1.5 GB libres",
+      "compatibility": ["Nebula Quest v2.4+", "Echoes RPG v1.12+"],
+      "screenshots": 4,
+      "versionHistory": [
+        { "version": "4.2", "date": "2026-11-15", "changes": "Texturas para la expansión Eclipse Estelar." },
+        { "version": "4.0", "date": "2026-10-10", "changes": "Reescalado completo a 4K y normal maps nuevos." }
+      ],
+      "security": "Mod no oficial. No modifica ejecutables. Instalación vía gestor de mods.",
+      "downloadable": true
+    },
+    {
+      "id": "c017", "name": "UI Redesign Mod", "type": "mod",
+      "category": "Mods", "categoryId": "mods",
+      "developer": "InterfaceCo", "version": "2.0.1", "size": "45 MB",
+      "date": "2026-10-28", "rating": 4.5, "downloads": 67000, "platform": "PC",
+      "cover": "", "license": "Mod no oficial", "tag": "Personalización",
+      "tags": ["Mods de videojuegos", "Complementos", "Personalización"],
+      "description": "Rediseña la interfaz del juego con un tema limpio y minimalista: menus, HUD, inventario y mapa. Totalmente configurable.",
+      "requirements": "Juego base v2.0+ · 1 GB RAM extra · 100 MB libres",
+      "compatibility": ["Nebula Quest v2.0+", "Storm Tactics v3.0+"],
+      "screenshots": 3,
+      "versionHistory": [
+        { "version": "2.0.1", "date": "2026-10-28", "changes": "Compatibilidad con Storm Tactics 3.0." },
+        { "version": "2.0.0", "date": "2026-09-15", "changes": "Rediseño completo del HUD y temas." }
+      ],
+      "security": "Mod no oficial. Solo reemplaza assets de UI. Sin código ejecutable.",
+      "downloadable": true
+    }
+  ]
+}
